@@ -1,0 +1,25 @@
+{
+  "name": "proof-of-compute-agents",
+  "version": "1.0.0",
+  "description": "Provider agent and verifier service for Proof-of-Compute",
+  "type": "module",
+  "scripts": {
+    "provider": "tsx provider/index.ts",
+    "verifier": "tsx verifier/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "nodemon": "^3.1.0",
+    "ts-node": "^10.9.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.4.0",
+    "vitest": "^2.1.0"
+  }
+}
